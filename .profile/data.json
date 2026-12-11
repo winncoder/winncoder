@@ -1,5 +1,5 @@
 {
- "key": "ad4618a3",
+ "key": "e416ffc2",
  "stars": 0,
  "contributions": 51,
  "repos": 6,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
