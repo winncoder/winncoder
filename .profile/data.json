@@ -1,8 +1,8 @@
 {
- "key": "2c3a6520",
+ "key": "fb0ce66f",
  "stars": 0,
- "contributions": 52,
- "repos": 7,
+ "contributions": 33,
+ "repos": 6,
  "followers": 0,
  "languages": [],
  "days": [
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -150,15 +154,6 @@
    "fork": false,
    "stars": 0,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "Test-Cloud-Pc",
-   "url": "https://github.com/winncoder/Test-Cloud-Pc",
-   "text": "Test version of prebulit cloud pc",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
